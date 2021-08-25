@@ -1,0 +1,1 @@
+Este espacio tiene como objetivo concentrar, documentar y compartir un proyecto pedagógico. El mismo esta enfocado en la constitución de un robot antropomorfismo de cuatro grados de libertad, que emplea en este momento una planta de control Arduino UNO y hace uso de servomotores como actuadores. Esta inspirado en un robot bipedo. 
